@@ -1,0 +1,10 @@
+{
+ "header": "| **Línea** | **Caudal (m³/h)** | **Longitud de cálculo (m)** | **Medida** | **Diámetro interior (mm)** | **Velocidad (m/s)** | **Re** | **Pérdida unitaria (Pa/m)** | **Caída de presión (kPa)** |",
+ "gradient_limit": "y una pérdida por fricción de a lo sumo {limit} Pa/m",
+ "no_gradient_limit": "sin límite de pérdida por fricción declarado",
+ "matters": {
+  "none_fits": "Ninguna medida del catálogo cumple los límites en la línea {tag}: se informa la mayor ({nominal}). Hace falta un catálogo con medidas mayores o revisar el caudal.",
+  "transitional": "La línea {tag} trabaja en régimen de transición (Re = {re}): el factor de fricción turbulento usado es incierto."
+ },
+ "no_matters": "Sin asuntos abiertos: todas las líneas cumplen los límites declarados."
+}

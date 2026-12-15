@@ -1,0 +1,15 @@
+{
+  "id": "pipe-sizing",
+  "version": "1.0.0",
+  "title": "Hydraulic sizing of pipes (PLB-MC-01)",
+  "question": "Which catalogue size does every line need so that the velocity and the friction loss stay within the declared limits, and what pressure drop does it have?",
+  "covers": "full-bore flow of one incompressible fluid in circular pipes: Darcy-Weisbach with the Colebrook-White friction factor (64/Re in laminar flow); fittings as an equivalent length declared by the project",
+  "entry_point": "pipingplumbingharness.modules.pipe_sizing.module:PipeSizingModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Canerias", "PLB-MC-01_Dimensionamiento_de_canerias"],
+    "en": ["01_Piping", "PLB-MC-01_Pipe_Sizing"]
+  },
+  "requires": [],
+  "publishes": ["piping.lines"]
+}

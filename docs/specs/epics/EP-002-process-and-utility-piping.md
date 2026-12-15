@@ -1,5 +1,5 @@
 # EP-002 Process and utility piping
-Harness: `291-plb-module` · Priority: 1 · Status: open
+Harness: `291-plb-module` · Priority: 1 · Status: in progress
 
 ## Goal
 Size lines for flow and pressure drop.
@@ -13,7 +13,7 @@ What belongs to another harness: it is reached only through the communication co
 
 ## Stories
 - [ ] Research of the discipline.
-- [ ] `line-sizing` module.
+- [x] `pipe-sizing` module, the `line-sizing` of this epic (CHG-001 keeps what is open).
 - [ ] `pressure-drop` module.
 
 ## Source in EPC-291

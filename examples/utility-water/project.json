@@ -1,0 +1,11 @@
+{
+ "id": "example-utility-water",
+ "discipline": "piping-plumbing",
+ "system_type": "industrial",
+ "modules": [
+  "pipe-sizing"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}

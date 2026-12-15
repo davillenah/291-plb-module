@@ -1,0 +1,30 @@
+{
+ "fluid": {
+  "name": "agua a 20 °C",
+  "density_kg_m3": 998.2,
+  "viscosity_pa_s": 0.001002,
+  "source": "propiedades del agua a 20 °C (valores del ejemplo)"
+ },
+ "limits": {
+  "max_velocity_m_s": 2.0,
+  "max_gradient_pa_m": 400,
+  "source": "criterio de diseño del ejemplo"
+ },
+ "catalogue": {
+  "name": "acero al carbono Sch 40 (ficticio del ejemplo)",
+  "sizes": [
+   {"nominal": "1\"", "inner_diameter_mm": 26.6, "roughness_mm": 0.045},
+   {"nominal": "1 1/2\"", "inner_diameter_mm": 40.9, "roughness_mm": 0.045},
+   {"nominal": "2\"", "inner_diameter_mm": 52.5, "roughness_mm": 0.045},
+   {"nominal": "3\"", "inner_diameter_mm": 77.9, "roughness_mm": 0.045},
+   {"nominal": "4\"", "inner_diameter_mm": 102.3, "roughness_mm": 0.045},
+   {"nominal": "6\"", "inner_diameter_mm": 154.1, "roughness_mm": 0.045}
+  ]
+ },
+ "lines": [
+  {"tag": "L-01", "flow_m3_h": 5, "length_m": 80, "fittings_equivalent_length_m": 12},
+  {"tag": "L-02", "flow_m3_h": 25, "length_m": 150, "fittings_equivalent_length_m": 20},
+  {"tag": "L-03", "flow_m3_h": 60, "length_m": 40, "fittings_equivalent_length_m": 8},
+  {"tag": "L-04", "flow_m3_h": 0.2, "length_m": 10}
+ ]
+}

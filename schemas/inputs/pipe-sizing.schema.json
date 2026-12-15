@@ -1,0 +1,119 @@
+{
+ "title": "Inputs of pipe-sizing",
+ "type": "object",
+ "properties": {
+  "catalogue": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "type": "string"
+    },
+    "sizes": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "inner_diameter_mm": {
+        "type": "number"
+       },
+       "nominal": {
+        "type": "string"
+       },
+       "roughness_mm": {
+        "type": "number"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "inner_diameter_mm",
+       "nominal",
+       "roughness_mm"
+      ]
+     }
+    }
+   },
+   "required": [
+    "name",
+    "sizes"
+   ],
+   "additionalProperties": false
+  },
+  "fluid": {
+   "type": "object",
+   "properties": {
+    "density_kg_m3": {
+     "type": "number"
+    },
+    "name": {
+     "type": "string"
+    },
+    "source": {
+     "type": "string"
+    },
+    "viscosity_pa_s": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "density_kg_m3",
+    "name",
+    "source",
+    "viscosity_pa_s"
+   ],
+   "additionalProperties": false
+  },
+  "limits": {
+   "type": "object",
+   "properties": {
+    "max_gradient_pa_m": {
+     "type": "number"
+    },
+    "max_velocity_m_s": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "max_gradient_pa_m",
+    "max_velocity_m_s",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "lines": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "fittings_equivalent_length_m": {
+      "type": "number"
+     },
+     "flow_m3_h": {
+      "type": "number"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "tag": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "flow_m3_h",
+     "length_m",
+     "tag"
+    ]
+   }
+  }
+ },
+ "required": [
+  "catalogue",
+  "fluid",
+  "limits",
+  "lines"
+ ],
+ "additionalProperties": false
+}

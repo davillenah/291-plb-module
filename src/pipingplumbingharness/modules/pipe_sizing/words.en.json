@@ -1,0 +1,10 @@
+{
+ "header": "| **Line** | **Flow (m³/h)** | **Design length (m)** | **Size** | **Inner diameter (mm)** | **Velocity (m/s)** | **Re** | **Friction gradient (Pa/m)** | **Pressure drop (kPa)** |",
+ "gradient_limit": "and a friction gradient of at most {limit} Pa/m",
+ "no_gradient_limit": "with no friction gradient limit declared",
+ "matters": {
+  "none_fits": "No catalogue size meets the limits on line {tag}: the largest ({nominal}) is reported. A catalogue with larger sizes or a review of the flow is needed.",
+  "transitional": "Line {tag} runs in the transitional regime (Re = {re}): the turbulent friction factor used is uncertain."
+ },
+ "no_matters": "No open matters: every line meets the declared limits."
+}
